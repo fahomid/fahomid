@@ -38,6 +38,7 @@ A multiplayer legendary warriors arena game for PC and Android. I build the netw
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-node-js-dark.png"><img src="assets/tag-node-js-light.png" height="32" alt="Node.js"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-cloudflare-workers-dark.png"><img src="assets/tag-cloudflare-workers-light.png" height="32" alt="Cloudflare Workers"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-payments-dark.png"><img src="assets/tag-payments-light.png" height="32" alt="Payments"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-netcode-dark.png"><img src="assets/tag-netcode-light.png" height="32" alt="Netcode"></picture>
 </p>
 <br clear="both">
+<br>
 
 <p>
 <a href="https://beatscale.77beats.com/"><img src="assets/beatscale.webp" width="47%" align="left" alt="The BeatScale home screen on a phone, with document scanning, image editing and text recognition tools"></a>
@@ -48,6 +49,7 @@ PDF, scanning and image tools for Android. A streaming engine works through larg
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-file-streaming-dark.png"><img src="assets/tag-file-streaming-light.png" height="32" alt="File streaming"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-resumable-jobs-dark.png"><img src="assets/tag-resumable-jobs-light.png" height="32" alt="Resumable jobs"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-one-time-purchases-dark.png"><img src="assets/tag-one-time-purchases-light.png" height="32" alt="One-time purchases"></picture>
 </p>
 <br clear="both">
+<br>
 
 <p>
 <a href="https://synapsprint.77beats.com/"><img src="assets/synapsprint.webp" width="47%" align="left" alt="Three SynapSprint screens on phones, showing a daily challenge, a brain state score and progress reports"></a>
