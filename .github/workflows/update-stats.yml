@@ -1,0 +1,42 @@
+name: Update stats
+
+on:
+  schedule:
+    # Every 6 hours, in UTC. Not on the full hour, because GitHub is busiest then and delays runs.
+    - cron: "17 */6 * * *"
+  workflow_dispatch: # adds the "Run workflow" button
+
+# Never let two runs write at the same time.
+concurrency:
+  group: update-stats
+
+permissions:
+  contents: write # needed to commit stats.json, and nothing more
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Fetch stats
+        run: node scripts/update-stats.mjs
+        env:
+          # GitHub creates this token for each run and it expires afterwards. There is no secret to store.
+          GITHUB_TOKEN: ${{ github.token }}
+          GITHUB_LOGIN: ${{ github.repository_owner }}
+
+      - name: Commit if something changed
+        run: |
+          git add stats.json
+          if git diff --cached --quiet; then
+            echo "No change"
+            exit 0
+          fi
+          # The bot is the author, so these commits don't count as your contributions.
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update GitHub stats"
+          git pull --rebase
+          git push
