@@ -29,49 +29,65 @@ An MCP server that gives coding agents the function or class they need instead o
 
 Oathsealed, BeatScale and SynapSprint come from [77beats](https://www.77beats.com/), my independent software studio.
 
-<p>
-<a href="https://oathsealed.77beats.com/"><img src="assets/oathsealed.webp" width="47%" align="left" alt="Three Oathsealed heroes: a knight with sword and shield, a Spartan with a spear and a ranger with a longbow"></a>
-<b><a href="https://oathsealed.77beats.com/">Oathsealed</a></b>&nbsp;&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/status-in-development-dark.png"><img src="assets/status-in-development-light.png" height="26" align="absmiddle" alt="In development"></picture>
-</p>
-
-<p>
-A multiplayer legendary warriors arena game for PC and Android. I build the networking and backend: deterministic simulation, rollback, desync detection and payments. A Node.js admin dashboard controls game balance and settings, connects PostHog and Sentry, and is locked behind Google login and passkeys.
-<br clear="both">
-</p>
-
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-node-js-dark.png"><img src="assets/tag-node-js-light.png" height="32" alt="Node.js"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-cloudflare-workers-dark.png"><img src="assets/tag-cloudflare-workers-light.png" height="32" alt="Cloudflare Workers"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-payments-dark.png"><img src="assets/tag-payments-light.png" height="32" alt="Payments"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-netcode-dark.png"><img src="assets/tag-netcode-light.png" height="32" alt="Netcode"></picture>
-</p>
+<table>
+  <tr>
+    <td rowspan="2" width="47%" valign="middle">
+      <a href="https://oathsealed.77beats.com/"><img src="assets/oathsealed.webp" width="100%" alt="Three Oathsealed heroes: a knight with sword and shield, a Spartan with a spear and a ranger with a longbow"></a>
+    </td>
+    <td width="53%" valign="top">
+      <p><b><a href="https://oathsealed.77beats.com/">Oathsealed</a></b>&nbsp;&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/status-in-development-dark.png"><img src="assets/status-in-development-light.png" height="26" align="absmiddle" alt="In development"></picture></p>
+      <p>A multiplayer legendary warriors arena game for PC and Android. I build the networking and backend: deterministic simulation, rollback, desync detection and payments. A Node.js admin dashboard controls game balance and settings, connects PostHog and Sentry, and is locked behind Google login and passkeys.</p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="bottom">
+      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-node-js-dark.png"><img src="assets/tag-node-js-light.png" height="32" alt="Node.js"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-cloudflare-workers-dark.png"><img src="assets/tag-cloudflare-workers-light.png" height="32" alt="Cloudflare Workers"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-payments-dark.png"><img src="assets/tag-payments-light.png" height="32" alt="Payments"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-netcode-dark.png"><img src="assets/tag-netcode-light.png" height="32" alt="Netcode"></picture>
+    </td>
+  </tr>
+</table>
 <br>
 
-<p>
-<a href="https://beatscale.77beats.com/"><img src="assets/beatscale.webp" width="47%" align="left" alt="The BeatScale home screen on a phone, with document scanning, image editing and text recognition tools"></a>
-<b><a href="https://beatscale.77beats.com/">BeatScale</a></b>&nbsp;&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/status-on-google-play-dark.png"><img src="assets/status-on-google-play-light.png" height="26" align="absmiddle" alt="On Google Play"></picture>
-</p>
-
-<p>
-PDF, scanning and image tools for Android. A streaming engine works through large files efficiently, with file size limited only by the device's free storage. Long jobs show live progress and notifications, and supported ones resume from checkpoints. Files are processed on the device, and premium is a one-time purchase.
-<br clear="both">
-</p>
-
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-file-streaming-dark.png"><img src="assets/tag-file-streaming-light.png" height="32" alt="File streaming"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-resumable-jobs-dark.png"><img src="assets/tag-resumable-jobs-light.png" height="32" alt="Resumable jobs"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-one-time-purchases-dark.png"><img src="assets/tag-one-time-purchases-light.png" height="32" alt="One-time purchases"></picture>
-</p>
+<table>
+  <tr>
+    <td rowspan="2" width="47%" valign="middle">
+      <a href="https://beatscale.77beats.com/"><img src="assets/beatscale.webp" width="100%" alt="The BeatScale home screen on a phone, with document scanning, image editing and text recognition tools"></a>
+    </td>
+    <td width="53%" valign="top">
+      <p><b><a href="https://beatscale.77beats.com/">BeatScale</a></b>&nbsp;&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/status-on-google-play-dark.png"><img src="assets/status-on-google-play-light.png" height="26" align="absmiddle" alt="On Google Play"></picture></p>
+      <p>PDF, scanning and image tools for Android. A streaming engine works through large files efficiently, with file size limited only by the device's free storage. Long jobs show live progress and notifications, and supported ones resume from checkpoints. Files are processed on the device, and premium is a one-time purchase.</p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="bottom">
+      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-file-streaming-dark.png"><img src="assets/tag-file-streaming-light.png" height="32" alt="File streaming"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-resumable-jobs-dark.png"><img src="assets/tag-resumable-jobs-light.png" height="32" alt="Resumable jobs"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-one-time-purchases-dark.png"><img src="assets/tag-one-time-purchases-light.png" height="32" alt="One-time purchases"></picture>
+    </td>
+  </tr>
+</table>
 <br>
 
-<p>
-<a href="https://synapsprint.77beats.com/"><img src="assets/synapsprint.webp" width="47%" align="left" alt="Three SynapSprint screens on phones, showing a daily challenge, a brain state score and progress reports"></a>
-<b><a href="https://synapsprint.77beats.com/">SynapSprint</a></b>&nbsp;&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/status-on-google-play-dark.png"><img src="assets/status-on-google-play-light.png" height="26" align="absmiddle" alt="On Google Play"></picture>
-</p>
-
-<p>
-A brain training app for Android. A short baseline measures reaction, focus, memory and dual-task skills, then users get three adaptive sessions a day. Each session ends with personalized AI insights, results feed weekly and monthly reports that track every skill over time, and the app handles subscription billing.
-<br clear="both">
-</p>
-
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-adaptive-sessions-dark.png"><img src="assets/tag-adaptive-sessions-light.png" height="32" alt="Adaptive sessions"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-ai-insights-dark.png"><img src="assets/tag-ai-insights-light.png" height="32" alt="AI insights"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-subscriptions-dark.png"><img src="assets/tag-subscriptions-light.png" height="32" alt="Subscriptions"></picture>
-</p>
+<table>
+  <tr>
+    <td rowspan="2" width="47%" valign="middle">
+      <a href="https://synapsprint.77beats.com/"><img src="assets/synapsprint.webp" width="100%" alt="Three SynapSprint screens on phones, showing a daily challenge, a brain state score and progress reports"></a>
+    </td>
+    <td width="53%" valign="top">
+      <p><b><a href="https://synapsprint.77beats.com/">SynapSprint</a></b>&nbsp;&nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/status-on-google-play-dark.png"><img src="assets/status-on-google-play-light.png" height="26" align="absmiddle" alt="On Google Play"></picture></p>
+      <p>A brain training app for Android. A short baseline measures reaction, focus, memory and dual-task skills, then users get three adaptive sessions a day. Each session ends with personalized AI insights, results feed weekly and monthly reports that track every skill over time, and the app handles subscription billing.</p>
+    </td>
+  </tr>
+  <tr>
+    <td valign="bottom">
+      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-adaptive-sessions-dark.png"><img src="assets/tag-adaptive-sessions-light.png" height="32" alt="Adaptive sessions"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-ai-insights-dark.png"><img src="assets/tag-ai-insights-light.png" height="32" alt="AI insights"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tag-subscriptions-dark.png"><img src="assets/tag-subscriptions-light.png" height="32" alt="Subscriptions"></picture>
+    </td>
+  </tr>
+</table>
 
 ## Selected private work
 
