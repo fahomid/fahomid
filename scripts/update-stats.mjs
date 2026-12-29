@@ -7,6 +7,7 @@ const API = process.env.GITHUB_GRAPHQL_URL ?? "https://api.github.com/graphql"; 
 const OUT = "stats.json";
 const ATTEMPTS = 3;
 const TIMEOUT_MS = 15_000;
+const DAY_MS = 86_400_000;
 const RETRY_DELAY_MS = Number(process.env.RETRY_DELAY_MS ?? 2_000);
 
 const QUERY = `
@@ -59,13 +60,20 @@ async function requestWithRetry(token, login) {
 function toStats(login, user) {
   const { contributionCalendar: calendar } = user.contributionsCollection;
   const days = calendar.weeks.flatMap((week) => week.contributionDays);
-  if (!Number.isInteger(calendar.totalContributions) || days.length < 30) {
+  const year = days.slice(-365);
+  // Only the first date is saved, so a missing day would shift every count after it.
+  const isComplete = year.length === 365 && year.every((day, i) =>
+    Number.isInteger(day.contributionCount) && Date.parse(day.date) === Date.parse(year[0].date) + i * DAY_MS);
+  if (!Number.isInteger(calendar.totalContributions) || !isComplete) {
     throw new PermanentError("GitHub's answer is missing contribution data");
   }
   return {
     login,
+    // GitHub's own total. Its calendar starts on a Sunday, so it can cover a few days more than 365.
     contributionsLastYear: calendar.totalContributions,
     last30Days: days.slice(-30).map((day) => ({ date: day.date, count: day.contributionCount })),
+    // One count per day, oldest first, starting on "from".
+    last365Days: { from: year[0].date, counts: year.map((day) => day.contributionCount) },
     publicRepos: user.repositories.totalCount,
   };
 }
